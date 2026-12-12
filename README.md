@@ -1,4 +1,4 @@
-BartoszHnat.github.io
+BartoszH.github.io
 
 #What it is?
 
